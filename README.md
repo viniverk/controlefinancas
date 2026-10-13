@@ -49,6 +49,9 @@ O envio automático acontece todo dia às 08:00 (Brasília).
    - **Editar**: nas compras do cartão, nos gastos avulsos e nos pagamentos concluídos aparece o botão ✏️ (ao lado da 🗑). Em compra parcelada dá para aplicar a mudança a todas as parcelas ou só a escolhida.
    - **Expandir/recolher**: na aba Cartões, clique no nome do cartão para recolher, em “Ver/Ocultar compras” para esconder as compras de cada fatura e use **Por data / Por categoria** para agrupar as compras (cada categoria também recolhe, com subtotal). “Expandir tudo / Recolher tudo” no topo. O app lembra o que você deixou aberto.
    - **Compilados**: no topo da aba Cartões aparece o total por cartão e por categoria (soma de todos os cartões) das faturas que vencem no mês. Em Gastos e limites, “De onde saiu o gasto” separa crédito × débito/à vista (gasto avulso) × contas, por categoria.
+   - **Previsão**: aba nova com receitas, contas/parcelas e faturas de cada mês (3, 6 ou 12 meses) e o saldo acumulado.
+   - **Verificar dados** (Configurações): acha duplicados, total de fatura de cartão apagado, limites inúteis, juros na fatura errada, despesa e receita que se anulam e contas pagas sem lançamento mensal, com botão de correção.
+   - **Desconto em folha**: no salário, informe o bruto e o desconto (ex.: Pensão); o app usa o líquido.
 3. **+ Fatura (informar total)**: lance só o total que veio no banco (ex.: R$ 1.500), com o **vencimento que você escolher**. Ela entra no caixa/calendário na data do vencimento, mas o **gasto conta no limite do mês em que a fatura foi gerada** (mês do meio do período), não no mês em que vence.
 4. Em cada fatura há **Editar vencimento / total** e **Marcar como paga**. Só o pagamento mexe no saldo.
 5. Fatura que você já tinha lançado como conta comum? Abra o lançamento e use **“Converter em fatura do cartão”**.
@@ -58,3 +61,8 @@ O envio automático acontece todo dia às 08:00 (Brasília).
 - Só chega notificação se houver algo importante no dia (conta perto de vencer/atrasada ou limite ≥ % escolhido nas Configurações).
 - Se o repositório ficar 60 dias sem nenhuma alteração, o GitHub pausa agendamentos: é só reativar na aba Actions.
 - WhatsApp: não incluí porque o jeito oficial exige conta comercial da Meta e é pago por mensagem. Dá para adicionar um aviso por Telegram ou CallMeBot depois, se quiserem.
+
+### Aba Cartões (novo layout)
+- Topo com 3 indicadores (faturas do mês, a pagar, já pago).
+- Cartões como "cartões" coloridos selecionáveis; **Todos** mostra o peso de cada cartão e a pizza por categoria.
+- Ao selecionar um cartão: fatura com status (paga / vence amanhã / atrasada), datas, ações, pizza e lista de compras recolhível com total.

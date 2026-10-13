@@ -227,8 +227,53 @@
   .pie-pct { color: var(--text-soft); width: 38px; text-align: right; font-size: .76rem; }
 
   /* Cartões */
+  .fc-row { cursor: pointer; } .fc-row:hover { background: var(--bg); }
+  .fc-detail td { background: var(--bg); padding: 10px 16px !important; }
+  .fc-group { margin-bottom: 8px; } .fc-line { display: flex; justify-content: space-between; gap: 12px; font-size: .82rem; padding: 2px 0; }
+  .fc-bar { height: 4px; border-radius: 2px; background: var(--border); margin-top: 4px; overflow: hidden; } .fc-bar i { display: block; height: 100%; } .fc-bar i.pos { background: var(--receita, #2f9e6e); } .fc-bar i.neg { background: var(--danger); }
+  .ck-card { border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; margin-bottom: 10px; background: var(--surface); }
+  .ck-card.warn { border-left: 4px solid var(--warn, #e0a83d); } .ck-card.info { border-left: 4px solid #4b7bbd; }
+  .ck-title { font-weight: 700; font-size: .88rem; } .ck-text { font-size: .8rem; color: var(--text-soft); margin: 4px 0 8px; }
+  .ck-actions { display: flex; flex-wrap: wrap; gap: 8px; }
   .ff-soft { color: var(--text-soft); }
   .ff-total-row td { border-top: 2px solid var(--border); }
+  .cc-kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 14px; }
+  .cc-kpi { border: 1px solid var(--border); background: var(--surface); border-radius: 12px; padding: 12px 14px; }
+  .cc-kpi span { display: block; font-size: .72rem; font-weight: 700; color: var(--text-soft); text-transform: uppercase; letter-spacing: .03em; }
+  .cc-kpi b { display: block; font-size: 1.15rem; margin-top: 4px; }
+  .cc-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(215px, 1fr)); gap: 12px; padding: 4px 2px 14px; margin-bottom: 6px; }
+  .cc-tile { min-width: 0; min-height: 148px; border: 3px solid transparent; border-radius: 16px; padding: 14px 16px; color: #fff; text-align: left; cursor: pointer; font: inherit; display: flex; flex-direction: column; gap: 4px; scroll-snap-align: start; opacity: .82; transition: transform .12s, opacity .12s, box-shadow .12s; }
+  .cc-tile:hover { opacity: 1; }
+  .cc-tile.sel { opacity: 1; border-color: var(--surface); box-shadow: 0 0 0 2px var(--primary), 0 8px 20px rgba(0,0,0,.18); transform: translateY(-2px); }
+  .cc-tile-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  .cc-tile-name { font-weight: 800; font-size: .95rem; }
+  .cc-tile-val { font-size: 1.55rem; font-weight: 800; letter-spacing: -.01em; margin-top: 6px; }
+  .cc-tile-sub { font-size: .74rem; opacity: .85; }
+  .cc-tile-chip { font-size: .68rem; font-weight: 700; padding: 3px 9px; border-radius: 999px; background: rgba(255,255,255,.2); white-space: nowrap; }
+  .cc-tile-chip.overdue { background: #d64545; } .cc-tile-chip.soon { background: #e0a83d; color: #3a2a05; }
+  .cc-tile-lim { margin-top: auto; font-size: .7rem; opacity: .92; }
+  .cc-tile-bar { height: 5px; border-radius: 3px; background: rgba(255,255,255,.28); overflow: hidden; margin: 8px 0 4px; } .cc-tile-bar i { display: block; height: 100%; background: #fff; }
+  .cc-tile.add { background: transparent !important; color: var(--text-soft); border: 2px dashed var(--border); align-items: center; justify-content: center; font-weight: 700; opacity: 1; }
+  .cc-plus { font-size: 1.6rem; line-height: 1; }
+  .cc-panel { border: 1px solid var(--border); background: var(--surface); border-radius: 14px; padding: 14px 16px; margin-bottom: 14px; }
+  .cc-panel-title { font-weight: 700; font-size: .9rem; margin-bottom: 10px; }
+  .cc-share { display: flex; align-items: center; gap: 10px; padding: 8px 0; cursor: pointer; font-size: .86rem; }
+  .cc-share:hover .cc-share-name { text-decoration: underline; }
+  .cc-dot { width: 12px; height: 12px; border-radius: 4px; flex-shrink: 0; }
+  .cc-share-name { width: 110px; flex-shrink: 0; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .cc-share-bar { flex: 1; height: 8px; border-radius: 4px; background: var(--border); overflow: hidden; } .cc-share-bar i { display: block; height: 100%; border-radius: 4px; }
+  .cc-share-pct { width: 36px; text-align: right; color: var(--text-soft); font-size: .76rem; }
+  .cc-detail-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; flex-wrap: wrap; margin: 4px 0 12px; }
+  .cc-detail-tools { display: flex; align-items: center; gap: 12px; }
+  .cc-inv-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+  .cc-eyebrow { font-size: .72rem; font-weight: 700; color: var(--text-soft); text-transform: uppercase; letter-spacing: .04em; }
+  .cc-inv-total { font-size: 1.9rem; font-weight: 800; letter-spacing: -.02em; margin-top: 2px; }
+  .cc-chip { font-size: .76rem; font-weight: 700; padding: 5px 12px; border-radius: 999px; background: var(--bg); border: 1px solid var(--border); white-space: nowrap; }
+  .cc-chip.paid { background: #e3f4ec; color: #1f7a52; border-color: #bfe3d0; } .cc-chip.overdue { background: #fbe4e4; color: #b03030; border-color: #f0bcbc; } .cc-chip.soon { background: #fdf1d8; color: #8a5d05; border-color: #f0dba8; }
+  .cc-meta { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--border); }
+  .cc-meta span { display: block; font-size: .7rem; color: var(--text-soft); font-weight: 600; } .cc-meta b { font-size: .86rem; }
+  .cc-prog { height: 6px; border-radius: 3px; background: var(--border); overflow: hidden; margin-top: 12px; } .cc-prog i { display: block; height: 100%; background: var(--receita); }
+  @media (max-width: 560px) { .cc-kpis { grid-template-columns: 1fr 1fr 1fr; gap: 6px; } .cc-kpi { padding: 10px; } .cc-kpi b { font-size: .98rem; } .cc-tiles { display: flex; overflow-x: auto; scroll-snap-type: x proximity; } .cc-tile { flex: 0 0 78%; scroll-snap-align: start; } .cc-meta { grid-template-columns: 1fr 1fr; } .cc-share-name { width: 80px; } }
   .cc-summary { border: 1px solid var(--border); border-radius: 12px; background: var(--surface); padding: 14px 16px; margin-bottom: 16px; }
   .cc-sum-row { display: flex; justify-content: space-between; gap: 10px; padding: 6px 0; font-size: .88rem; border-bottom: 1px solid var(--border); }
   .cc-sum-row:last-child { border-bottom: none; }
@@ -315,6 +360,7 @@
     <button class="sb-item" data-tab="list"><svg viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>Lançamentos</button>
     <button class="sb-item" data-tab="calendar"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Calendário</button>
     <button class="sb-item" data-tab="budget"><svg viewBox="0 0 24 24"><path d="M21 12A9 9 0 1 1 12 3v9z"/><path d="M15 3.5A9 9 0 0 1 20.5 9H15z"/></svg>Gastos e limites</button>
+    <button class="sb-item" data-tab="forecast"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>Previsão</button>
     <button class="sb-item" data-tab="cards"><svg viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19M6 15h4"/></svg>Cartões</button>
     <button class="sb-item" data-tab="admin" id="adminTabBtn" hidden><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg>Administração</button>
   </nav>
@@ -415,18 +461,24 @@
       </div>
     </section>
 
+    <section id="panelForecast" hidden>
+      <p class="ff-settings-sub" style="margin:0 0 12px;">Quanto já está comprometido em cada mês: salários e contas cadastrados, parcelas de financiamento/consórcio e as faturas dos cartões (inclusive parcelas de compras já feitas). Não inclui gastos futuros que você ainda não lançou.</p>
+      <div class="bd-actions"><select id="fcMonths"><option value="3">3 meses</option><option value="6" selected>6 meses</option><option value="12">12 meses</option></select></div>
+      <div id="forecastBody"></div>
+    </section>
+
     <section id="panelCards" hidden>
       <div class="ff-cal-header">
         <button class="ff-btn-icon" id="cardPrev">‹</button>
         <div class="ff-cal-month" id="cardMonthLabel"></div>
         <button class="ff-btn-icon" id="cardNext">›</button>
       </div>
-      <p class="ff-settings-sub" style="margin:-4px 0 10px;">Faturas pelo mês de <b>vencimento</b>. Cada compra conta no limite do mês em que foi feita, e a fatura só entra no caixa quando vence.</p>
       <div class="bd-actions">
         <button class="ff-btn ff-btn-primary" id="btnNewPurchase">+ Compra no cartão</button>
         <button class="ff-btn ff-btn-ghost" id="btnNewInvoice">+ Fatura (informar total)</button>
-        <button class="ff-btn ff-btn-ghost" id="btnNewCard">+ Novo cartão</button>
+        <button class="ff-btn ff-btn-ghost" id="btnNewCard" hidden>+ Novo cartão</button>
       </div>
+      <p class="ff-settings-sub" style="margin:0 0 14px;">Faturas pelo mês de <b>vencimento</b>. Cada compra conta no limite do mês em que foi feita; a fatura só entra no caixa quando vence.</p>
       <div id="cardsList"></div>
     </section>
 
@@ -472,6 +524,17 @@
       <input id="fNome" type="text" placeholder="Ex: Financiamento do carro" required>
     </div>
 
+    <div class="ff-field-row" id="fDescontoWrap" hidden>
+      <div class="ff-field">
+        <label>Desconto em folha (opcional)</label>
+        <input id="fDescNome" type="text" placeholder="Ex: Pensão" maxlength="40">
+      </div>
+      <div class="ff-field">
+        <label>Valor do desconto (R$)</label>
+        <input id="fDesc" type="number" min="0" step="0.01">
+      </div>
+    </div>
+    <div class="ff-settings-sub" id="fLiquidoHint" hidden style="margin:-4px 0 10px;"></div>
     <div class="ff-field-row">
       <div class="ff-field">
         <label id="fValorLabel">Valor (R$)</label>
@@ -519,6 +582,16 @@
       </div>
     </div>
   </form>
+</div>
+
+<!-- ===== Verificar dados ===== -->
+<div class="ff-overlay" id="checkOverlay" hidden>
+  <div class="ff-modal" style="max-width:560px;">
+    <h2>Verificar dados</h2>
+    <p class="ff-settings-sub" style="margin:-8px 0 12px;">Procura duplicados, totais de fatura soltos, limites que nunca contam e contas sem lançamento mensal. Nada muda até você clicar em uma correção.</p>
+    <div id="checkBody"></div>
+    <div class="ff-modal-actions"><span></span><button type="button" class="ff-btn ff-btn-primary" id="checkClose">Fechar</button></div>
+  </div>
 </div>
 
 <!-- ===== Gasto avulso ===== -->
@@ -797,6 +870,13 @@
 
     <div class="ff-settings-row">
       <div>
+        <div class="ff-settings-label">Verificar dados</div>
+        <div class="ff-settings-sub">Acha duplicados e lançamentos que podem estar errados.</div>
+      </div>
+      <button class="ff-btn ff-btn-ghost" id="btnCheck">Verificar</button>
+    </div>
+    <div class="ff-settings-row">
+      <div>
         <div class="ff-settings-label">Exportar dados</div>
         <div class="ff-settings-sub">Baixa um arquivo .json de backup.</div>
       </div>
@@ -889,8 +969,8 @@
   const DEFAULT_CATS = ['Moradia', 'Contas de casa', 'Supermercado', 'Lanchonete e restaurantes', 'Combustível', 'Transporte', 'Saúde', 'Educação', 'Lazer', 'Vestuário', 'Financiamentos', 'Outros'];
   const MONTHS = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
   const WEEKDAYS = ['Dom', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb'];
-  const PAGE_TITLES = { overview: 'Início', list: 'Lançamentos', calendar: 'Calendário', budget: 'Gastos e limites', cards: 'Cartões', admin: 'Administração' };
-  const PANELS = { overview: 'panelOverview', list: 'panelList', calendar: 'panelCalendar', budget: 'panelBudget', cards: 'panelCards', admin: 'panelAdmin' };
+  const PAGE_TITLES = { overview: 'Início', list: 'Lançamentos', calendar: 'Calendário', budget: 'Gastos e limites', cards: 'Cartões', forecast: 'Previsão dos próximos meses', admin: 'Administração' };
+  const PANELS = { overview: 'panelOverview', list: 'panelList', calendar: 'panelCalendar', budget: 'panelBudget', cards: 'panelCards', forecast: 'panelForecast', admin: 'panelAdmin' };
   const STATUS_RANK = { overdue: 0, soon: 1, ok: 2, done: 3 };
   const PIE_COLORS = ['#2f6f5e', '#e0a83d', '#d64545', '#4b7bbd', '#8a5fb3', '#3fa7a0', '#c9733d', '#7f8c5a', '#b34f7a', '#6d7b8a'];
 
@@ -1063,6 +1143,8 @@
     if (tipo === 'conta') return 'Contas de casa';
     return 'Outros';
   }
+  // valor que realmente entra/sai: salário = bruto − desconto em folha
+  function valorEfetivo(i) { const v = Number(i.valorParcela) || 0; return TIPOS[i.tipo] && TIPOS[i.tipo].natureza === 'receita' ? Math.max(0, v - (Number(i.desconto) || 0)) : v; }
   function catOf(item) { return item.categoria || defaultCatForTipo(item.tipo); }
   function isFaturaPayment(p) { return p.tipo === 'fatura' || p.categoria === CARD_CAT; }
 
@@ -1200,7 +1282,7 @@
       if (st.status === 'done') return;
       const d = st.due;
       if (!((d >= start && d <= end) || (isCurrent && d < start))) return;
-      const v = Number(i.valorParcela) || 0;
+      const v = valorEfetivo(i);
       if (TIPOS[i.tipo].natureza === 'receita') out.receitaPrev += v;
       else {
         out.despesaPrev += v;
@@ -1266,9 +1348,9 @@
         <span class="ff-dot ${info.status}"></span>
         <div class="ff-row-body">
           <div class="ff-row-name">${escapeHtml(item.nome)}</div>
-          <div class="ff-row-sub">${escapeHtml(tag)} · ${dueText(nat, info)}${dateLabel}</div>
+          <div class="ff-row-sub">${escapeHtml(tag)} · ${dueText(nat, info)}${dateLabel}${item.desconto > 0 ? ` · bruto ${fmtMoney(item.valorParcela)} − ${escapeHtml(item.descontoNome || 'desconto')} ${fmtMoney(item.desconto)}` : ''}</div>
         </div>
-        <div class="ff-row-value ${nat}">${fmtMoney(item.valorParcela)}</div>
+        <div class="ff-row-value ${nat}">${fmtMoney(valorEfetivo(item))}</div>
         ${info.status !== 'done' ? `<button class="ff-row-check" data-action="pay" title="Marcar como ${nat === 'receita' ? 'recebido' : 'pago'}">✓</button>` : ''}
       </div>`;
   }
@@ -1400,7 +1482,7 @@
       const st = getStatus(i);
       if (st.status === 'done') return;
       const nat = TIPOS[i.tipo].natureza;
-      out.push({ kind: 'item', id: i.id, nome: i.nome, categoria: nat === 'despesa' ? catOf(i) : '', natureza: nat, valor: Number(i.valorParcela) || 0, date: st.due, status: st.status, diffDays: st.diffDays, tipo: i.tipo });
+      out.push({ kind: 'item', id: i.id, nome: i.nome, categoria: nat === 'despesa' ? catOf(i) : '', natureza: nat, valor: valorEfetivo(i), date: st.due, status: st.status, diffDays: st.diffDays, tipo: i.tipo });
     });
     pendingInvoices().forEach(inv => {
       const st = invoiceStatus(inv);
@@ -1805,20 +1887,36 @@
       <div class="ff-section-title" style="margin-top:14px;">O que foi gasto nesta fatura</div>
       ${pieHtml(slices, 'fatura')}
       ${purchasesHtml(inv, list)}`;
+    const chip = inv.isPaid ? '<span class="cc-chip paid">✓ Paga</span>' : `<span class="cc-chip ${st.status}">${dueText('despesa', st)}</span>`;
+    const paidPct = inv.total > 0 ? Math.min(100, Math.round(inv.paid / inv.total * 100)) : 0;
     return `
       <div class="cc-inv">
-        <div class="cc-inv-top">
+        <div class="cc-inv-head">
           <div>
-            <div class="cc-inv-title">Fatura com vencimento em ${fmtDateFull(inv.due)}</div>
-            <div class="cc-inv-sub">Compras de ${fmtDateShort(inv.start)} a ${fmtDateShort(inv.closing)}</div>
-            ${comp ? `<div class="cc-inv-sub">${comp}</div>` : ''}
+            <div class="cc-eyebrow">Fatura de ${MONTHS[inv.due.getMonth()]}</div>
+            <div class="cc-inv-total">${fmtMoney(inv.total)}</div>
           </div>
-          <div class="cc-inv-total">${fmtMoney(inv.total)}</div>
+          ${chip}
         </div>
-        ${statusHtml}${actions}
-        ${inv.purchases.length ? `<div class="cc-toggle" data-toggle="${invKey}">${chev(invKey)} ${isOpen(invKey) ? 'Ocultar' : 'Ver'} compras (${inv.purchases.length})</div>` : ''}
+        <div class="cc-meta">
+          <div><span>Compras de</span><b>${fmtDateShort(inv.start)} a ${fmtDateShort(inv.closing)}</b></div>
+          <div><span>Fecha</span><b>${fmtDateShort(inv.closing)}</b></div>
+          <div><span>Vence</span><b>${fmtDateFull(inv.due)}</b></div>
+        </div>
+        ${!inv.isPaid && inv.paid > 0 ? `<div class="cc-prog"><i style="width:${paidPct}%"></i></div><div class="cc-inv-sub">Pago ${fmtMoney(inv.paid)} · falta ${fmtMoney(inv.remaining)}</div>` : ''}
+        ${comp ? `<div class="cc-inv-sub" style="margin-top:8px;">${comp}</div>` : ''}
+        ${actions}
       </div>
-      ${isOpen(invKey) ? detail : ''}`;
+      ${detail}`;
+  }
+  const CARD_GRADS = ['linear-gradient(135deg,#2f6f5e,#1b4a3e)', 'linear-gradient(135deg,#7a55c4,#4a2f8a)', 'linear-gradient(135deg,#e08a2e,#a85a12)', 'linear-gradient(135deg,#3f7bc4,#234f8a)', 'linear-gradient(135deg,#c4527f,#832c52)', 'linear-gradient(135deg,#5b6b7a,#36424d)'];
+  let cardSel = 'all';
+  function cardTileStatus(mine) {
+    if (!mine.length) return '<span class="cc-tile-chip">Sem fatura</span>';
+    const open = mine.filter(i => !i.isPaid && i.total > 0);
+    if (!open.length) return '<span class="cc-tile-chip">✓ Paga</span>';
+    const st = invoiceStatus(open.sort((a, b) => a.due - b.due)[0]);
+    return `<span class="cc-tile-chip ${st.status}">${dueText('despesa', st)}</span>`;
   }
   function renderCards() {
     $('cardMonthLabel').textContent = `${monthName(cardMonth)} ${cardYear}`;
@@ -1829,50 +1927,80 @@
       const b = $('cardsEmptyAdd'); if (b) b.addEventListener('click', () => openCardModal(null));
       return;
     }
+    if (cardSel !== 'all' && !cards.some(c => c.id === cardSel)) cardSel = 'all';
     const invs = cardInvoices();
-    const monthEnd = new Date(cardYear, cardMonth + 1, 0);
-    el.innerHTML = cards.map(card => {
-      const mine = invs.filter(i => i.cartaoId === card.id);
-      const here = mine.filter(i => i.due.getFullYear() === cardYear && i.due.getMonth() === cardMonth).sort((a, b) => a.due - b.due);
-      let body;
-      if (here.length) body = here.map(invoiceBlockHtml).join('');
-      else {
-        const next = mine.filter(i => i.due > monthEnd).sort((a, b) => a.due - b.due)[0];
-        body = `<div class="ff-empty-note" style="padding:14px 0; text-align:left;">Sem fatura com vencimento em ${MONTHS[cardMonth]}.${next ? ` Próxima: ${fmtDateFull(next.due)}.` : ''}</div>`;
-      }
-      const fech = clampDay(card.fechamento) >= 31 ? 'fecha no último dia do mês' : `fecha dia ${card.fechamento}`;
-      return `
-        <div class="cc-card">
-          <div class="cc-head">
-            <div class="cc-title" data-toggle="card:${card.id}">${chev('card:' + card.id)}<div><div class="cc-name">💳 ${escapeHtml(card.nome)}</div><div class="cc-sub">${fech} · vence dia ${card.vencimento}${Number(card.limite) > 0 ? ` · limite de gastos ${fmtMoney(card.limite)}/mês` : ''}</div></div></div>
-            <button class="ff-link-inline" data-action="edit-card" data-card="${card.id}">editar</button>
-          </div>
-          ${isOpen('card:' + card.id) ? body : ''}
-        </div>`;
-    }).join('');
-    // Compilado do mês (faturas que vencem no mês exibido)
-    const monthInvs = invs.filter(i => i.due.getFullYear() === cardYear && i.due.getMonth() === cardMonth && cards.some(c => c.id === i.cartaoId));
-    let summary = '';
-    if (monthInvs.length) {
-      const perCard = cards.map(c => ({ c, t: monthInvs.filter(i => i.cartaoId === c.id).reduce((a, i) => a + i.total, 0) })).filter(x => x.t > 0);
+    const ms = monthStats(cardYear, cardMonth);
+    const inMonth = i => i.due.getFullYear() === cardYear && i.due.getMonth() === cardMonth;
+    const monthInvs = invs.filter(i => inMonth(i) && cards.some(c => c.id === i.cartaoId) && i.total > 0);
+    const totalAll = monthInvs.reduce((t, i) => t + i.total, 0);
+    const paidAll = monthInvs.reduce((t, i) => t + Math.min(i.paid, i.total), 0);
+    const toPay = monthInvs.reduce((t, i) => t + i.remaining, 0);
+
+    const kpis = `<div class="cc-kpis">
+      <div class="cc-kpi"><span>Faturas do mês</span><b>${fmtMoney(totalAll)}</b></div>
+      <div class="cc-kpi"><span>A pagar</span><b class="${toPay > 0 ? 'neg' : 'pos'}">${fmtMoney(toPay)}</b></div>
+      <div class="cc-kpi"><span>Já pago</span><b class="pos">${fmtMoney(paidAll)}</b></div>
+    </div>`;
+
+    const tile = (id, nome, grad, valor, sub, chipHtml, limitHtml) => `
+      <button type="button" class="cc-tile ${cardSel === id ? 'sel' : ''}" data-selcard="${id}" style="background:${grad}">
+        <div class="cc-tile-top"><span class="cc-tile-name">${escapeHtml(nome)}</span>${chipHtml}</div>
+        <div class="cc-tile-val">${fmtMoney(valor)}</div>
+        <div class="cc-tile-sub">${sub}</div>
+        ${limitHtml || ''}
+      </button>`;
+    const tiles = [];
+    if (cards.length > 1) tiles.push(tile('all', 'Todos os cartões', 'linear-gradient(135deg,#27313a,#10171c)', totalAll, `${cards.length} cartões · fatura de ${MONTHS[cardMonth]}`, '', ''));
+    cards.forEach((card, idx) => {
+      const mine = monthInvs.filter(i => i.cartaoId === card.id);
+      const tot = mine.reduce((t, i) => t + i.total, 0);
+      const fech = clampDay(card.fechamento) >= 31 ? 'fecha no fim do mês' : `fecha dia ${card.fechamento}`;
+      const lim = Number(card.limite) || 0;
+      const used = ms.cardSpend[card.id] ? ms.cardSpend[card.id].pago + ms.cardSpend[card.id].semDetalhe : 0;
+      const limitHtml = lim > 0 ? `<div class="cc-tile-lim"><div class="cc-tile-bar"><i style="width:${Math.min(100, Math.round(used / lim * 100))}%"></i></div><span>Gasto em ${MONTHS[cardMonth]}: ${fmtMoney(used)} de ${fmtMoney(lim)}</span></div>` : '';
+      tiles.push(tile(card.id, card.nome, CARD_GRADS[idx % CARD_GRADS.length], tot, `${fech} · vence dia ${card.vencimento}`, cardTileStatus(mine), limitHtml));
+    });
+    tiles.push('<button type="button" class="cc-tile add" data-action="new-card"><span class="cc-plus">＋</span>Novo cartão</button>');
+
+    const viewToggle = `<div class="cc-seg"><button class="${cardView === 'data' ? 'on' : ''}" data-view="data">Por data</button><button class="${cardView === 'categoria' ? 'on' : ''}" data-view="categoria">Por categoria</button></div>`;
+    let detail = '';
+    if (cardSel === 'all') {
+      const perCard = cards.map((c, idx) => ({ c, idx, t: monthInvs.filter(i => i.cartaoId === c.id).reduce((a, i) => a + i.total, 0) })).filter(x => x.t > 0);
       const byCat = {};
       monthInvs.forEach(i => {
         i.purchases.forEach(p => { const k = p.categoria || 'Outros'; byCat[k] = (byCat[k] || 0) + (Number(p.valor) || 0); });
         if (i.semDetalhe > 0) byCat['Sem detalhamento'] = (byCat['Sem detalhamento'] || 0) + i.semDetalhe;
       });
-      const totalAll = perCard.reduce((a, x) => a + x.t, 0);
-      summary = `<div class="cc-summary">
-        <div class="ff-section-title" style="margin-top:0;">Compilado de ${MONTHS[cardMonth]} · faturas que vencem no mês</div>
-        ${perCard.map(x => `<div class="cc-sum-row"><span>💳 ${escapeHtml(x.c.nome)}</span><b>${fmtMoney(x.t)}</b></div>`).join('')}
-        <div class="cc-sum-row"><span><b>Total dos cartões</b></span><b>${fmtMoney(totalAll)}</b></div>
-        <div class="ff-section-title">Por categoria (soma de todos os cartões)</div>
-        ${pieHtml(Object.entries(byCat).map(([label, value]) => ({ label, value })), 'nas faturas')}
-      </div>`;
+      detail = perCard.length ? `
+        <div class="cc-panel">
+          <div class="cc-panel-title">Quanto cada cartão pesa em ${MONTHS[cardMonth]}</div>
+          ${perCard.map(x => `<div class="cc-share" data-selcard="${x.c.id}"><span class="cc-dot" style="background:${CARD_GRADS[x.idx % CARD_GRADS.length]}"></span><span class="cc-share-name">${escapeHtml(x.c.nome)}</span><div class="cc-share-bar"><i style="width:${Math.round(x.t / totalAll * 100)}%;background:${CARD_GRADS[x.idx % CARD_GRADS.length]}"></i></div><b>${fmtMoney(x.t)}</b><span class="cc-share-pct">${Math.round(x.t / totalAll * 100)}%</span></div>`).join('')}
+        </div>
+        <div class="cc-panel">
+          <div class="cc-panel-title">O que foi gasto, somando todos os cartões</div>
+          ${pieHtml(Object.entries(byCat).map(([label, value]) => ({ label, value })), 'nas faturas')}
+        </div>
+        <div class="ff-settings-sub">Toque num cartão acima para ver a fatura e as compras dele.</div>`
+        : `<div class="ff-empty-note">Nenhuma fatura vence em ${MONTHS[cardMonth]}. Use ‹ › para trocar o mês.</div>`;
+    } else {
+      const card = cards.find(c => c.id === cardSel);
+      const mine = invs.filter(i => i.cartaoId === card.id);
+      const here = mine.filter(inMonth).sort((a, b) => a.due - b.due);
+      const monthEnd = new Date(cardYear, cardMonth + 1, 0);
+      let body;
+      if (here.length) body = here.map(invoiceBlockHtml).join('');
+      else {
+        const next = mine.filter(i => i.due > monthEnd).sort((a, b) => a.due - b.due)[0];
+        body = `<div class="ff-empty-note">Sem fatura vencendo em ${MONTHS[cardMonth]}.${next ? `<br>Próxima: <b>${fmtDateFull(next.due)}</b> · ${fmtMoney(next.total)}` : ''}</div>`;
+      }
+      detail = `
+        <div class="cc-detail-head">
+          <div><div class="cc-name">${escapeHtml(card.nome)}</div><div class="cc-sub">Fecha ${clampDay(card.fechamento) >= 31 ? 'no último dia do mês' : 'dia ' + card.fechamento} · vence dia ${card.vencimento}${Number(card.limite) > 0 ? ` · meta de gasto ${fmtMoney(card.limite)}/mês` : ''}</div></div>
+          <div class="cc-detail-tools">${here.some(i => i.purchases.length) ? viewToggle : ''}<button class="ff-link-inline" data-action="edit-card" data-card="${card.id}">Editar cartão</button></div>
+        </div>
+        ${body}`;
     }
-    el.insertAdjacentHTML('afterbegin', summary + `<div class="cc-toolbar">
-      <div class="cc-seg"><button class="${cardView === 'data' ? 'on' : ''}" data-view="data">Por data</button><button class="${cardView === 'categoria' ? 'on' : ''}" data-view="categoria">Por categoria</button></div>
-      <div><button class="ff-link-inline" data-action="expand-all">Expandir tudo</button> · <button class="ff-link-inline" data-action="collapse-all">Recolher tudo</button></div>
-    </div>`);
+    el.innerHTML = kpis + `<div class="cc-tiles">${tiles.join('')}</div>` + detail;
   }
 
   // ----- Fatura: informar total e vencimento -----
@@ -2088,8 +2216,9 @@
     const pay = {
       id: uid(), itemId: item.id, nome: item.nome,
       categoria: nat === 'despesa' ? catOf(item) : 'Receitas',
-      valor: Number(item.valorParcela) || 0, data: isoDate(due), pagoEm: isoDate(new Date()), natureza: nat, tipo: item.tipo
+      valor: valorEfetivo(item), data: isoDate(due), pagoEm: isoDate(new Date()), natureza: nat, tipo: item.tipo
     };
+    if (item.desconto > 0) { pay.bruto = Number(item.valorParcela) || 0; pay.desconto = Number(item.desconto); pay.descontoNome = item.descontoNome || ''; }
     payments.push(pay);
     if (item.totalParcelas) {
       item.parcelasPagas = Math.min(item.totalParcelas, (item.parcelasPagas || 0) + 1);
@@ -2212,9 +2341,17 @@
     $('rowTipoCat').style.gridTemplateColumns = nat === 'despesa' ? '' : '1fr';
     $('fParcelasWrap').hidden = !isParcelado(tipo);
     $('fContempladoWrap').hidden = tipo !== 'consorcio';
-    $('fValorLabel').textContent = nat === 'receita' ? 'Valor (R$)' : 'Valor da parcela (R$)';
+    $('fValorLabel').textContent = tipo === 'salario' ? 'Salário bruto (R$)' : nat === 'receita' ? 'Valor (R$)' : 'Valor da parcela (R$)';
+    $('fDescontoWrap').hidden = tipo !== 'salario';
+    updateLiquidoHint();
     $('fDiaLabel').textContent = nat === 'receita' ? 'Data do recebimento' : 'Data do vencimento';
     updateCatHint();
+  }
+  function updateLiquidoHint() {
+    const on = $('fTipo').value === 'salario';
+    const v = parseFloat($('fValor').value) || 0, d = parseFloat($('fDesc').value) || 0;
+    $('fLiquidoHint').hidden = !(on && d > 0 && v > 0);
+    $('fLiquidoHint').textContent = `Você recebe líquido ${fmtMoney(Math.max(0, v - d))} (${fmtMoney(v)} − ${fmtMoney(d)}${$('fDescNome').value.trim() ? ' de ' + $('fDescNome').value.trim() : ''}). O app usa o valor líquido nas contas.`;
   }
   function toggleMoreDetails(show) {
     $('moreDetails').hidden = !show;
@@ -2232,12 +2369,14 @@
     $('fNome').value = item ? item.nome : '';
     fillCategorySelect($('fCategoria'), item ? catOf(item) : defaultCatForTipo($('fTipo').value), 'item');
     $('fValor').value = item ? item.valorParcela : '';
+    $('fDesc').value = item && item.desconto ? item.desconto : ''; $('fDescNome').value = item ? (item.descontoNome || '') : '';
     $('fDia').value = item ? item.dataVencimento : isoDate(new Date());
     $('fTotalParcelas').value = item && item.totalParcelas ? item.totalParcelas : '';
     $('fParcelasPagas').value = item ? (item.parcelasPagas || 0) : 0;
     $('fContemplado').checked = !!(item && item.contemplado);
     $('fObs').value = item ? (item.observacao || '') : '';
     toggleFormFields();
+    updateLiquidoHint();
     toggleMoreDetails(!!(item && (isParcelado(item.tipo) || item.observacao || item.contemplado)));
     $('modalOverlay').hidden = false;
   }
@@ -2253,6 +2392,8 @@
     let totalParcelas = parc ? (parseInt($('fTotalParcelas').value, 10) || null) : null;
     let parcelasPagas = parc ? (parseInt($('fParcelasPagas').value, 10) || 0) : 0;
     if (tipo === 'renda_extra') { totalParcelas = 1; parcelasPagas = 0; }
+    const desconto = tipo === 'salario' ? Math.max(0, parseFloat($('fDesc').value) || 0) : 0;
+    const descontoNome = desconto > 0 ? $('fDescNome').value.trim() : '';
     const contemplado = $('fContemplado').checked;
     const observacao = $('fObs').value.trim();
     let categoria = '';
@@ -2261,15 +2402,16 @@
     if (!nome) { err.textContent = 'Informe um nome.'; return; }
     if (!(valorParcela > 0)) { err.textContent = 'Informe um valor válido.'; return; }
     if (!dataVencimento) { err.textContent = 'Informe uma data.'; return; }
+    if (desconto >= valorParcela) { err.textContent = 'O desconto precisa ser menor que o salário bruto.'; return; }
     if (parc) {
       if (!(totalParcelas > 0)) { err.textContent = 'Informe o total de parcelas (em “Mais detalhes”).'; toggleMoreDetails(true); return; }
       if (parcelasPagas > totalParcelas) { err.textContent = 'Parcelas pagas não pode ser maior que o total.'; return; }
     }
     if (editingId) {
       const item = items.find(i => i.id === editingId);
-      Object.assign(item, { tipo, nome, categoria, valorParcela, dataVencimento, totalParcelas, parcelasPagas, contemplado, observacao });
+      Object.assign(item, { tipo, nome, categoria, valorParcela, desconto, descontoNome, dataVencimento, totalParcelas, parcelasPagas, contemplado, observacao });
     } else {
-      items.push({ id: uid(), tipo, nome, categoria, valorParcela, dataVencimento, primeiroVencimento: dataVencimento, totalParcelas, parcelasPagas, contemplado, observacao });
+      items.push({ id: uid(), tipo, nome, categoria, valorParcela, desconto, descontoNome, dataVencimento, primeiroVencimento: dataVencimento, totalParcelas, parcelasPagas, contemplado, observacao });
     }
     saveItems(); closeItemModal(); renderAll();
   }
@@ -2549,6 +2691,169 @@
   // =====================================================================
 
   function closeMenu() { document.body.classList.remove('menu-open'); }
+  // =====================================================================
+  // Previsão dos próximos meses
+  // =====================================================================
+  const fcOpen = new Set();
+  function forecastData(nMonths) {
+    const now = new Date(); const ci = now.getFullYear() * 12 + now.getMonth();
+    const invs = cardInvoices();
+    const out = []; let acc = 0;
+    for (let k = 0; k < nMonths; k++) {
+      const mi = ci + k, y = Math.floor(mi / 12), m = mi % 12, key = `${y}-${pad2(m + 1)}`;
+      const L = { rec: [], con: [], car: [] };
+      payments.filter(p => (p.data || '').slice(0, 7) === key && p.tipo !== 'cartao').forEach(p => {
+        const line = { nome: p.nome, valor: Number(p.valor) || 0, feito: true };
+        if (p.natureza === 'receita') L.rec.push(line);
+        else if (p.tipo === 'fatura') L.car.push(line);
+        else L.con.push(line);
+      });
+      items.forEach(i => {
+        if (getStatus(i).status === 'done') return;
+        const d = getNextDue(i), dueIdx = d.getFullYear() * 12 + d.getMonth(), s0 = Math.max(dueIdx, ci);
+        if (mi < s0) return;
+        const j = mi - s0;
+        const remaining = i.totalParcelas ? i.totalParcelas - (i.parcelasPagas || 0) : Infinity;
+        if (j >= remaining) return;
+        const nat = TIPOS[i.tipo].natureza;
+        const line = { nome: i.nome + (i.totalParcelas ? ` (${(i.parcelasPagas || 0) + j + 1}/${i.totalParcelas})` : ''), valor: valorEfetivo(i), feito: false };
+        (nat === 'receita' ? L.rec : L.con).push(line);
+      });
+      invs.forEach(inv => {
+        if (inv.isPaid || !(inv.total > 0)) return;
+        const di = inv.due.getFullYear() * 12 + inv.due.getMonth();
+        if (di === mi || (k === 0 && di < ci)) L.car.push({ nome: `Fatura ${inv.card.nome} · vence ${fmtDateShort(inv.due)}`, valor: inv.remaining, feito: false });
+      });
+      const sum = a => a.reduce((t, x) => t + x.valor, 0);
+      const rec = sum(L.rec), con = sum(L.con), car = sum(L.car), saldo = rec - con - car;
+      acc += saldo;
+      out.push({ y, m, rec, con, car, saldo, acc, L });
+    }
+    return out;
+  }
+  function renderForecast() {
+    const n = Number($('fcMonths').value) || 6;
+    const data = forecastData(n);
+    if (!items.length && !payments.length) { $('forecastBody').innerHTML = '<div class="ff-empty-note">Cadastre salários, contas e cartões para ver a previsão.</div>'; return; }
+    const worst = data.reduce((a, b) => (b.saldo < a.saldo ? b : a), data[0]);
+    const maxAbs = Math.max(1, ...data.map(d => Math.abs(d.saldo)));
+    const cls = v => v >= 0 ? 'pos' : 'neg';
+    const cap = t => t.charAt(0).toUpperCase() + t.slice(1);
+    const rowsHtml = data.map(d => {
+      const key = `${d.y}-${d.m}`, open = fcOpen.has(key);
+      const detail = open ? `<tr class="fc-detail"><td colspan="6">${[['Receitas', d.L.rec, 'pos'], ['Contas e parcelas', d.L.con, 'neg'], ['Cartões', d.L.car, 'neg']].map(([t, arr, c]) => arr.length ? `<div class="fc-group"><b>${t}</b>${arr.map(x => `<div class="fc-line"><span>${escapeHtml(x.nome)}${x.feito ? ' <span class="ff-soft">· já lançado</span>' : ''}</span><span class="${c}">${fmtMoney(x.valor)}</span></div>`).join('')}</div>` : '').join('') || '<span class="ff-soft">Nada previsto.</span>'}</td></tr>` : '';
+      return `<tr class="fc-row" data-fc="${key}"><td class="ff-table-name">${open ? '▾' : '▸'} ${cap(MONTHS[d.m])} ${d.y}</td><td class="ff-table-value pos">${fmtMoney(d.rec)}</td><td class="ff-table-value">${fmtMoney(d.con)}</td><td class="ff-table-value">${fmtMoney(d.car)}</td><td class="ff-table-value ${cls(d.saldo)}"><b>${d.saldo < 0 ? '− ' : ''}${fmtMoney(Math.abs(d.saldo))}</b><div class="fc-bar"><i class="${cls(d.saldo)}" style="width:${Math.round(Math.abs(d.saldo) / maxAbs * 100)}%"></i></div></td><td class="ff-table-value ${cls(d.acc)}">${d.acc < 0 ? '− ' : ''}${fmtMoney(Math.abs(d.acc))}</td></tr>${detail}`;
+    }).join('');
+    $('forecastBody').innerHTML = `
+      <div class="ff-summary">
+        <div><span>Mês mais apertado</span><b class="${cls(worst.saldo)}">${cap(MONTHS[worst.m])} · ${worst.saldo < 0 ? '− ' : ''}${fmtMoney(Math.abs(worst.saldo))}</b></div>
+        <div><span>Saldo acumulado em ${n} meses</span><b class="${cls(data[data.length - 1].acc)}">${data[data.length - 1].acc < 0 ? '− ' : ''}${fmtMoney(Math.abs(data[data.length - 1].acc))}</b></div>
+        <div><span>Cartões nesse período</span><b>${fmtMoney(data.reduce((t, d) => t + d.car, 0))}</b></div>
+      </div>
+      <div class="ff-table-wrap"><table class="ff-table fc-table">
+        <thead><tr><th>Mês</th><th class="num">Receitas</th><th class="num">Contas e parcelas</th><th class="num">Cartões</th><th class="num">Saldo do mês</th><th class="num">Acumulado</th></tr></thead>
+        <tbody>${rowsHtml}</tbody></table></div>
+      <div class="ff-settings-sub">Clique num mês para ver o que compõe cada valor. O saldo é a previsão com o que já está cadastrado, sem saldo inicial em conta.</div>`;
+  }
+
+  // =====================================================================
+  // Verificar dados
+  // =====================================================================
+  const norm = t => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+  const JUROS_RE = /juros|multa|encargo|iof|mora/i;
+  function computeDataIssues() {
+    const out = [];
+    const cards = settings.cartoes || [];
+    const ignored = new Set(settings.checksIgnorados || []);
+    // 1. lançamentos duplicados
+    const groups = {};
+    items.forEach(i => { const k = [i.tipo, norm(i.nome), i.valorParcela, i.totalParcelas || '', i.primeiroVencimento || i.dataVencimento].join('|'); (groups[k] = groups[k] || []).push(i); });
+    Object.entries(groups).forEach(([k, g]) => {
+      if (g.length < 2 || ignored.has('dup:' + k)) return;
+      const keep = g.find(i => payments.some(p => p.itemId === i.id)) || g[0];
+      out.push({ id: 'dup:' + k, nivel: 'warn', titulo: `“${g[0].nome}” está cadastrado ${g.length} vezes`, texto: `Mesmo valor (${fmtMoney(g[0].valorParcela)}), tipo e datas. Mantendo uma só.`, acoes: [{ label: 'Excluir a duplicada', fix: 'dup', arg: g.filter(i => i !== keep).map(i => i.id).join(',') }] });
+    });
+    // 2. totais de fatura de cartão que não existe mais
+    Object.entries(settings.faturas || {}).forEach(([k, f]) => {
+      const [cid, key] = k.split('|');
+      if (cards.some(c => c.id === cid)) return;
+      const sug = cards.map(c => ({ c, tot: payments.filter(p => p.tipo === 'cartao' && p.cartaoId === c.id && invoiceFor(c, p.data).key === key).reduce((t, p) => t + (Number(p.valor) || 0), 0) }));
+      const hit = sug.find(x => Math.abs(x.tot - Number(f.total)) < 0.011);
+      out.push({ id: 'orf:' + k, nivel: 'warn', titulo: `Total de fatura ${fmtMoney(f.total)} ligado a um cartão que não existe mais`, texto: `Fatura de ${key.slice(5)}/${key.slice(0, 4)}${f.due ? ', vencimento ' + fmtDateFull(parseISO(f.due)) : ''}. Hoje ele é ignorado.${hit ? ` As compras do ${hit.c.nome} somam o mesmo valor.` : ''}`,
+        acoes: cards.map(c => ({ label: `Usar no ${c.nome}${hit && hit.c.id === c.id ? ' ★' : ''}`, fix: 'moveFat', arg: `${k}>${c.id}` })).concat([{ label: 'Remover', fix: 'rmFat', arg: k }]) });
+    });
+    // 3. limites
+    Object.keys(settings.limites || {}).forEach(c => {
+      if (norm(c) === norm(CARD_CAT)) out.push({ id: 'lim:' + c, nivel: 'warn', titulo: `Limite de ${fmtMoney(settings.limites[c])} em “${c}” nunca é usado`, texto: 'A fatura do cartão não conta como categoria (as compras já contam, mês a mês). Use o limite de cada cartão.', acoes: [{ label: 'Remover esse limite', fix: 'rmLimit', arg: c }] });
+    });
+    (settings.categorias || []).forEach(c => {
+      if (norm(c) === norm(CARD_CAT) && c !== CARD_CAT && !(settings.limites || {})[c]) out.push({ id: 'cat:' + c, nivel: 'info', titulo: `Categoria “${c}” é parecida com a reservada do cartão`, texto: 'Pode confundir os relatórios.', acoes: [{ label: 'Remover categoria', fix: 'rmLimit', arg: c }] });
+    });
+    const fixedBy = {};
+    items.forEach(i => { if (TIPOS[i.tipo].natureza === 'despesa' && getStatus(i).status !== 'done') fixedBy[catOf(i)] = (fixedBy[catOf(i)] || 0) + (Number(i.valorParcela) || 0); });
+    Object.entries(settings.limites || {}).forEach(([c, L]) => {
+      const f = fixedBy[c] || 0;
+      if (L > 0 && f > L + 0.005 && norm(c) !== norm(CARD_CAT)) out.push({ id: 'low:' + c, nivel: 'warn', titulo: `Limite de ${c} (${fmtMoney(L)}) é menor que os compromissos fixos (${fmtMoney(f)})`, texto: 'Ele fica estourado todo mês só com parcelas e contas fixas.', acoes: [{ label: `Ajustar para ${fmtMoney(Math.ceil(f))}`, fix: 'setLimit', arg: `${c}|${Math.ceil(f)}` }] });
+    });
+    // 4. fatura paga a mais + juros lançado na fatura seguinte
+    cardInvoices().forEach(inv => {
+      const diff = Math.round((inv.paid - inv.total) * 100) / 100;
+      if (diff <= 0.005) return;
+      const cand = payments.find(p => p.tipo === 'cartao' && p.cartaoId === inv.cartaoId && JUROS_RE.test(p.nome) && Math.abs(p.valor - diff) < 0.011 && invoiceFor(inv.card, p.data).key !== inv.key);
+      out.push({ id: `over:${inv.cartaoId}|${inv.key}`, nivel: 'warn', titulo: `Fatura ${inv.card.nome} (vence ${fmtDateShort(inv.due)}) foi paga com ${fmtMoney(diff)} a mais que as compras`,
+        texto: cand ? `“${cand.nome}” (${fmtMoney(cand.valor)}) tem data ${fmtDateShort(parseISO(cand.data))} e caiu em outra fatura. Provavelmente pertence a esta.` : 'Confira se falta lançar algum juro/encargo ou se o valor pago está certo.',
+        acoes: cand ? [{ label: `Mover “${cand.nome}” para esta fatura`, fix: 'moveJuros', arg: `${cand.id}|${isoDate(inv.closing)}` }] : [] });
+    });
+    // 5. despesa e receita iguais que se anulam (desconto em folha)
+    const sal = items.filter(i => i.tipo === 'salario');
+    items.filter(i => TIPOS[i.tipo].natureza === 'despesa').forEach(e => {
+      const r = items.find(x => TIPOS[x.tipo].natureza === 'receita' && norm(x.nome) === norm(e.nome) && Number(x.valorParcela) === Number(e.valorParcela));
+      const alvos = sal.filter(x => x.id !== (r && r.id));
+      if (!r || !alvos.length || ignored.has('folha:' + e.id)) return;
+      out.push({ id: 'folha:' + e.id, nivel: 'info', titulo: `“${e.nome}” existe como conta e como receita (${fmtMoney(e.valorParcela)})`, texto: 'Os dois se anulam. Se é um desconto do holerite, dá para lançar como desconto em folha no salário.',
+        acoes: alvos.map(sv => ({ label: `Descontar de ${sv.nome}`, fix: 'folha', arg: `${e.id}|${r.id}|${sv.id}` })).concat([{ label: 'Manter assim', fix: 'ignore', arg: 'folha:' + e.id }]) });
+    });
+    // 6. contas pagas sem lançamento mensal
+    const seen = new Set();
+    payments.slice().sort((a, b) => (b.data || '').localeCompare(a.data || '')).forEach(p => {
+      if (p.tipo !== 'conta' || !p.itemId || items.some(i => i.id === p.itemId)) return;
+      const nm = norm(p.nome);
+      if (seen.has(nm) || items.some(i => norm(i.nome) === nm) || ignored.has('rec:' + nm)) return;
+      seen.add(nm);
+      out.push({ id: 'rec:' + nm, nivel: 'info', titulo: `“${p.nome}” foi paga, mas não tem lançamento mensal`, texto: `Sem ele não há lembrete no próximo mês. Último pagamento: ${fmtMoney(p.valor)} em ${fmtDateShort(parseISO(p.data))}.`, acoes: [{ label: 'Recriar como conta mensal', fix: 'recreate', arg: p.id }, { label: 'Foi uma vez só', fix: 'ignore', arg: 'rec:' + nm }] });
+    });
+    return out;
+  }
+  function renderChecks() {
+    const list = computeDataIssues();
+    $('checkBody').innerHTML = list.length ? list.map(x => `
+      <div class="ck-card ${x.nivel}">
+        <div class="ck-title">${x.nivel === 'warn' ? '⚠️' : 'ℹ️'} ${escapeHtml(x.titulo)}</div>
+        <div class="ck-text">${escapeHtml(x.texto)}</div>
+        <div class="ck-actions">${(x.acoes || []).map(a => `<button type="button" class="ff-btn ff-btn-ghost" data-fix="${a.fix}" data-arg="${escapeHtml(a.arg)}">${escapeHtml(a.label)}</button>`).join('')}</div>
+      </div>`).join('') : '<div class="ff-empty-note">✅ Nenhum problema encontrado nos seus dados.</div>';
+  }
+  function applyFix(fix, arg) {
+    settings.faturas = settings.faturas || {}; settings.limites = settings.limites || {};
+    if (fix === 'dup') { const ids = new Set(arg.split(',')); items = items.filter(i => !ids.has(i.id)); }
+    else if (fix === 'moveFat') { const [k, cid] = arg.split('>'); const key = k.split('|')[1]; const nk = cid + '|' + key; if (!settings.faturas[nk]) settings.faturas[nk] = settings.faturas[k]; delete settings.faturas[k]; }
+    else if (fix === 'rmFat') delete settings.faturas[arg];
+    else if (fix === 'rmLimit') { delete settings.limites[arg]; settings.categorias = (settings.categorias || []).filter(c => c !== arg); }
+    else if (fix === 'setLimit') { const [c, v] = arg.split('|'); settings.limites[c] = Number(v); }
+    else if (fix === 'moveJuros') { const [pid, iso] = arg.split('|'); const p = payments.find(x => x.id === pid); if (p) p.data = iso; }
+    else if (fix === 'folha') {
+      const [eid, rid, sid] = arg.split('|'); const e = items.find(i => i.id === eid), sv = items.find(i => i.id === sid);
+      if (e && sv) { sv.desconto = Math.round(((Number(sv.desconto) || 0) + Number(e.valorParcela)) * 100) / 100; sv.descontoNome = sv.descontoNome ? sv.descontoNome + ' + ' + e.nome : e.nome; items = items.filter(i => i.id !== eid && i.id !== rid); }
+    }
+    else if (fix === 'recreate') {
+      const p = payments.find(x => x.id === arg);
+      if (p) { const nd = advanceOneMonth(p.data); items.push({ id: uid(), tipo: 'conta', nome: p.nome, categoria: p.categoria || '', valorParcela: Number(p.valor) || 0, desconto: 0, descontoNome: '', dataVencimento: nd, primeiroVencimento: nd, totalParcelas: null, parcelasPagas: 0, contemplado: false, observacao: '' }); }
+    }
+    else if (fix === 'ignore') { settings.checksIgnorados = (settings.checksIgnorados || []).concat([arg]); }
+    fbSave({ items: JSON.stringify(items), payments: JSON.stringify(payments), settings: JSON.stringify(settings) });
+    renderChecks(); renderAll(); showToast('Pronto, corrigido.');
+  }
+
   function switchTab(tab) {
     if (tab === 'admin' && !isAdmin) tab = 'overview';
     activeTab = tab;
@@ -2565,6 +2870,7 @@
     else if (activeTab === 'calendar') renderCalendar();
     else if (activeTab === 'budget') renderBudget();
     else if (activeTab === 'cards') renderCards();
+    else if (activeTab === 'forecast') renderForecast();
     else if (activeTab === 'admin') renderAdminList();
   }
   function shiftMonth(kind, delta) {
@@ -2594,6 +2900,7 @@
     $('formDuplicate').addEventListener('click', handleFormDuplicate);
     $('modalOverlay').addEventListener('click', e => { if (e.target.id === 'modalOverlay') closeItemModal(); });
     $('itemForm').addEventListener('submit', handleFormSubmit);
+    ['fValor', 'fDesc', 'fDescNome'].forEach(id => $(id).addEventListener('input', updateLiquidoHint));
     $('fTipo').addEventListener('change', () => { toggleFormFields(); if (!editingId) fillCategorySelect($('fCategoria'), defaultCatForTipo($('fTipo').value), 'item'); updateCatHint(); });
     $('fCategoria').addEventListener('change', e => { onCategoryChange(e.target); updateCatHint(); });
     $('toggleMore').addEventListener('click', () => toggleMoreDetails($('moreDetails').hidden));
@@ -2667,6 +2974,10 @@
     $('invoiceOverlay').addEventListener('click', e => { if (e.target.id === 'invoiceOverlay') closeInvoiceModal(); });
     $('cFimMes').addEventListener('change', e => { $('cFech').disabled = e.target.checked; if (e.target.checked) $('cFech').value = 31; });
     $('cardsList').addEventListener('click', e => {
+      const nc = e.target.closest('[data-action="new-card"]');
+      if (nc) { openCardModal(null); return; }
+      const sc = e.target.closest('[data-selcard]');
+      if (sc) { cardSel = sc.dataset.selcard; renderCards(); return; }
       const view = e.target.closest('[data-view]');
       if (view) { cardView = view.dataset.view; saveCollapsed(); renderCards(); return; }
       const ea = e.target.closest('[data-action="expand-all"],[data-action="collapse-all"]');
@@ -2709,6 +3020,12 @@
     $('settingsClose').addEventListener('click', () => { $('settingsOverlay').hidden = true; });
     $('settingsOverlay').addEventListener('click', e => { if (e.target.id === 'settingsOverlay') $('settingsOverlay').hidden = true; });
     $('btnExport').addEventListener('click', exportData);
+    $('btnCheck').addEventListener('click', () => { renderChecks(); $('checkOverlay').hidden = false; });
+    $('checkClose').addEventListener('click', () => { $('checkOverlay').hidden = true; });
+    $('checkOverlay').addEventListener('click', e => { if (e.target.id === 'checkOverlay') $('checkOverlay').hidden = true; });
+    $('checkBody').addEventListener('click', e => { const b = e.target.closest('button[data-fix]'); if (b) applyFix(b.dataset.fix, b.dataset.arg); });
+    $('fcMonths').addEventListener('change', renderForecast);
+    $('forecastBody').addEventListener('click', e => { const r = e.target.closest('tr[data-fc]'); if (!r) return; const k = r.dataset.fc; if (fcOpen.has(k)) fcOpen.delete(k); else fcOpen.add(k); renderForecast(); });
     $('btnImport').addEventListener('click', () => $('importFile').click());
     $('importFile').addEventListener('change', e => { if (e.target.files[0]) importData(e.target.files[0]); e.target.value = ''; });
     $('btnLogout').addEventListener('click', handleLogout);
