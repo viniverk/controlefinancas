@@ -2,7 +2,7 @@
    - deixa o site instalável no celular (PWA)
    - recebe e mostra as notificações (Firebase Cloud Messaging) */
 
-const CACHE = 'nossas-financas-v1';
+const CACHE = 'caderno-financas-v2';
 const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 
 // ---- Notificações push (FCM) ----

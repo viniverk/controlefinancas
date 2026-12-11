@@ -1,16 +1,26 @@
 {
-  "name": "Nossas Finanças",
-  "short_name": "Finanças",
-  "description": "Controle financeiro da família: contas, parcelas, receitas, limites por categoria e alertas.",
+  "name": "Caderno de Finanças",
+  "short_name": "Caderno",
+  "description": "Caderno de finanças da família: entradas, saídas e saldo do mês.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#fafaf9",
-  "theme_color": "#173a32",
+  "background_color": "#3b2f2a",
+  "theme_color": "#3b2f2a",
   "lang": "pt-BR",
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
   ]
 }
